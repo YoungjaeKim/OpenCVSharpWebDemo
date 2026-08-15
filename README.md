@@ -1,3 +1,5 @@
+
+
 # OpenCVSharpWebDemo
 This demo project follows [OpenCVSharp](https://github.com/shimat/opencvsharp) instruction article [http://schima.hatenablog.com/entry/2014/01/22/203026](http://schima.hatenablog.com/entry/2014/01/22/203026).
 
@@ -13,3 +15,4 @@ The Post-build event makes copy opencv-related dll files into `\bin` directory i
 - Visual Studio 2015
 - Tested on IISExpress
 - Tested on Azure WebApp (formerly called AzureWebsites)
+- Demo: Upload an image to `/Home/Canny` to test OpenCV Canny edge detection.
